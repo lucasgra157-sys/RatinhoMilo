@@ -1,0 +1,8 @@
+{
+  "name": "Milo Labirinto Studio",
+  "description": "Estúdio interativo de animação 1080p para criar vídeos infantis de labirinto com cenários imersivos, estilos 3D e exportação em vídeo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
